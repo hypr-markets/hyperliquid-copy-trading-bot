@@ -1,7 +1,31 @@
-# Hypr Copy Trader
+<!-- hypr:header -->
+<p align="center">
+  <a href="https://hypr.markets?utm_source=github&utm_medium=copy-trader&utm_campaign=readme&utm_content=logo"><img src="docs/hypr-markets-logo.png" alt="Hypr Markets" width="72" height="72"></a>
+</p>
 
-A free desktop app for Mac, Windows and Linux that follows another Hyperliquid wallet or vault and mirrors its perp
-positions in your account, scaled to your size. Made by [Hypr Markets](https://app.hypr.markets/tools).
+<h1 align="center">Hyperliquid Copy Trading Bot</h1>
+
+<p align="center"><b>Copy any Hyperliquid wallet or vault automatically.</b><br>Free and open source, for Mac, Windows and Linux. Made by <a href="https://hypr.markets?utm_source=github&utm_medium=copy-trader&utm_campaign=readme&utm_content=byline">Hypr Markets</a>.</p>
+
+<p align="center">
+  <a href="https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/hypr-markets/hyperliquid-copy-trading-bot?label=release&color=9ABFBB"></a>
+  <a href="https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/hypr-markets/hyperliquid-copy-trading-bot/total?color=8FB3D4"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-30343C">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-30343C"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases/latest/download/Hypr-Copy-Trader-mac.dmg"><b>Download for Mac</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases/latest/download/Hypr-Copy-Trader-windows-setup.exe"><b>Download for Windows</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases/latest/download/Hypr-Copy-Trader-linux.AppImage">Linux</a> &nbsp;·&nbsp;
+  <a href="https://app.hypr.markets/tools/hyperliquid-copy-trading-bot?utm_source=github&utm_medium=copy-trader&utm_campaign=readme&utm_content=title">Website</a>
+</p>
+
+<p align="center"><img src="docs/screenshot-dashboard.png" alt="Hyperliquid Copy Trading Bot dashboard running in practice mode" width="900"></p>
+<!-- /hypr:header -->
+
+
+
 
 ## What it does
 
@@ -31,9 +55,9 @@ Spot balances are not copied. Markets outside Hyperliquid's main perp list are s
 
 | System  | File |
 | ------- | ---- |
-| Mac     | [Hypr-Copy-Trader-mac.dmg](https://github.com/hypr-markets/hypr-copy-trader/releases/latest/download/Hypr-Copy-Trader-mac.dmg) |
-| Windows | [Hypr-Copy-Trader-windows-setup.exe](https://github.com/hypr-markets/hypr-copy-trader/releases/latest/download/Hypr-Copy-Trader-windows-setup.exe) |
-| Linux   | [Hypr-Copy-Trader-linux.AppImage](https://github.com/hypr-markets/hypr-copy-trader/releases/latest/download/Hypr-Copy-Trader-linux.AppImage) |
+| Mac     | [Hypr-Copy-Trader-mac.dmg](https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases/latest/download/Hypr-Copy-Trader-mac.dmg) |
+| Windows | [Hypr-Copy-Trader-windows-setup.exe](https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases/latest/download/Hypr-Copy-Trader-windows-setup.exe) |
+| Linux   | [Hypr-Copy-Trader-linux.AppImage](https://github.com/hypr-markets/hyperliquid-copy-trading-bot/releases/latest/download/Hypr-Copy-Trader-linux.AppImage) |
 
 The builds are not code-signed yet. On Windows, if SmartScreen warns you, choose **More info**, then **Run anyway**.
 On a Mac, open the app once, choose **Done** when macOS says it cannot verify it, then go to **System Settings >
@@ -48,12 +72,6 @@ The app never asks for your wallet's private key or seed phrase.
    Hyperliquid lets an approved trading key place and cancel orders only: **it cannot withdraw or transfer your funds.**
 3. You can remove the key at any time on [app.hyperliquid.xyz/API](https://app.hyperliquid.xyz/API), or choose
    **Forget this key** in the app.
-
-## Fees
-
-The app is free. Every live order includes the Hypr Markets builder fee of **0.05%** of the order value, paid to
-builder address `0xeA6Ffd17204a06133a91482B15A185CfAD5E743a`. You approve this fee once when you connect; it is shown
-on every screen and added on top of Hyperliquid's own trading fees. Practice mode charges nothing real.
 
 ## Practice mode
 
@@ -91,6 +109,23 @@ Run the tests with `npx vitest run apps/copy-trader`.
 - The app has to be running to follow the leader. While it is closed, nothing is copied, including the leader closing a
   position.
 - This app is a tool, not advice. Nothing here is a promise of profit.
+
+<!-- hypr:more -->
+## Screenshots
+
+<p align="center"><img src="docs/screenshot-welcome.png" alt="Welcome screen: practice mode or connect your Hyperliquid account" width="900"></p>
+
+## More free Hyperliquid tools by Hypr Markets
+
+- [Hyperliquid Grid Bot](https://github.com/hypr-markets/hyperliquid-grid-bot): free grid trading bot for Hyperliquid perps and spot.
+- [Hyperliquid Trading Bot](https://github.com/hypr-markets/hyperliquid-trading-bot): EMA cross, RSI, breakout and DCA strategies with stop-loss and take-profit.
+- [Hyperliquid Martingale & DCA Bot](https://github.com/hypr-markets/hyperliquid-martingale-dca-bot): safety orders, a take-profit that follows the average, and a stop-loss.
+- [Hyperliquid Portfolio Rebalancer](https://github.com/hypr-markets/hyperliquid-portfolio-rebalancer): hold a target crypto mix and rebalance automatically.
+- [Hyperliquid Funding Rate Arbitrage Bot](https://github.com/hypr-markets/hyperliquid-funding-rate-arbitrage-bot): delta-neutral spot long + perp short that collects funding.
+- [Hyperliquid Telegram & Discord Signal Bot](https://github.com/hypr-markets/hyperliquid-telegram-discord-signal-bot): auto-trade Telegram and Discord signals on Hyperliquid.
+
+All apps, guides and calculators: [hypr.markets](https://hypr.markets?utm_source=github&utm_medium=copy-trader&utm_campaign=readme&utm_content=more) · [Free Hyperliquid tools](https://app.hypr.markets/downloads?utm_source=github&utm_medium=copy-trader&utm_campaign=readme&utm_content=more) · [Hyperliquid calculators](https://app.hypr.markets/tools?utm_source=github&utm_medium=copy-trader&utm_campaign=readme&utm_content=more)
+<!-- /hypr:more -->
 
 ## License
 

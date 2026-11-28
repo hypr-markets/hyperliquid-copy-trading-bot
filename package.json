@@ -1,7 +1,7 @@
 {
-  "name": "hypr-copy-trader",
+  "name": "hyperliquid-copy-trading-bot",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Free Hyperliquid copy trader for Mac and Windows by Hypr Markets",
   "license": "MIT",
   "type": "module",

@@ -36,7 +36,7 @@ export const copyApp: AppDefinition<CopyConfig> = {
     },
     { key: "allocation", label: "Allocation", type: "number", unit: "USDC", min: 0, group: "Size", help: "USDC set aside for copying. With max leverage it also caps the total size copied." },
     { key: "multiplier", label: "Multiplier", type: "number", unit: "×", min: 0, step: 0.01, group: "Size", showIf: { key: "sizing", equals: "multiplier" }, help: "0.1 copies one tenth of every position the leader holds." },
-    { key: "maxLeverage", label: "Max leverage (my side)", type: "number", unit: "×", min: 1, max: 50, step: 1, group: "Size", help: "Copied positions stay under allocation × this. Leverage per coin is the leader's, up to this cap." },
+    { key: "maxLeverage", label: "Leverage cap", type: "number", unit: "×", min: 1, max: 50, step: 1, group: "Size", help: "Your copied positions stay under allocation × this. Each coin uses the leader's leverage, up to this cap." },
     { key: "coins", label: "Coins to copy", type: "text", placeholder: "all, or BTC, ETH, SOL", group: "Markets", help: 'Write "all", or list the perps to copy separated by commas.' },
     { key: "exclude", label: "Never copy", type: "text", placeholder: "e.g. DOGE, PEPE", group: "Markets", help: "Perps to skip even if the leader trades them." },
     { key: "minTradeUsd", label: "Minimum trade", type: "number", unit: "USDC", min: 10, group: "Orders", help: "Differences worth less are ignored. Hyperliquid's smallest order is $10." },

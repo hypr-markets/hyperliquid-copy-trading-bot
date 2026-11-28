@@ -1,13 +1,13 @@
 {
   "name": "hypr-copy-trader",
   "productName": "Hypr Copy Trader",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Free Hyperliquid copy trader for Mac and Windows by Hypr Markets",
   "author": "Hypr Markets",
   "license": "MIT",
   "private": true,
   "main": "dist/main.cjs",
-  "repository": "hypr-markets/hypr-copy-trader",
+  "repository": "hypr-markets/hyperliquid-copy-trading-bot",
   "homepage": "https://app.hypr.markets/tools/hyperliquid-copy-trading-bot",
   "build": {
     "appId": "markets.hypr.copy-trader",
@@ -63,7 +63,7 @@
     "publish": {
       "provider": "github",
       "owner": "hypr-markets",
-      "repo": "hypr-copy-trader",
+      "repo": "hyperliquid-copy-trading-bot",
       "releaseType": "release"
     }
   }
